@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+__pycache__/
+.next/
+dist/
+*.pyc
+.DS_Store
+.vercel
+*.pem
+*.key
+credentials*.json
+service-account*.json
